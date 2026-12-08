@@ -9,7 +9,7 @@ Notes, PDFs and C coding (with the MSP430 tools for ECE 306) in one calm workspa
 Open **CENTER-Setup.exe**. It installs CENTER for your Windows account (no administrator rights needed), adds it to the
 Start menu and your desktop, and keeps it up to date automatically.
 
-> Windows may show a blue **"Windows protected your PC"** screen, because CENTER is new and its installer is not signed yet. Choose **More info**, then **Run anyway**.
+> CENTER is signed, but Windows may still show a blue **"Windows protected your PC"** screen for a while, because CENTER is new. Choose **More info**, check that **Publisher** shows a name (not "Unknown publisher"), then choose **Run anyway**.
 
 Remove CENTER any time from **Settings › Apps**. Your notes, PDFs, projects and settings stay on your computer.
 
