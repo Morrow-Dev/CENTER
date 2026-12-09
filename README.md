@@ -1,6 +1,6 @@
 # CENTER
 
-Notes, PDFs and C coding (with the MSP430 tools for ECE 306) in one calm workspace.
+Notes, PDFs and C coding (with tools for TI's MSP430 microcontrollers) in one calm workspace.
 
 ## Download
 
